@@ -92,7 +92,7 @@ Buka langsung di browser tanpa instalasi:
 
 ### 2. Menjalankan WebGIS secara Lokal
 ```bash
-git clone https://github.com/Abrar-rawr/ZONAGERAI_UAS_GEO.git
+git clone https://github.com/ardeliaanasywa/ZONAGERAI_UAS_GEO.git
 cd ZONAGERAI_UAS_GEO
 python3 -m http.server 8000
 ```
